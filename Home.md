@@ -1,2 +1,3 @@
 # Status
-{"active": True}
+
+{"active": true}
